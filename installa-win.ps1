@@ -3,7 +3,7 @@
 # Nessun .exe nostro: Smart App Control non ha nulla da bloccare.
 #
 # Riga per l'utente (Win+R):
-#   powershell -NoProfile -ExecutionPolicy Bypass -c "[Net.ServicePointManager]::SecurityProtocol='Tls12'; irm https://raw.githubusercontent.com/fntanyl/tool-installer/main/installa-win.ps1 | iex"
+#   powershell -NoProfile -ExecutionPolicy Bypass -c "[Net.ServicePointManager]::SecurityProtocol='Tls12'; irm https://raw.githubusercontent.com/DigitalWebNIL/tool-installer/main/installa-win.ps1 | iex"
 # Rilanciarla = riparare. Opzioni tramite variabili d'ambiente prima di irm:
 #   $env:NILUFAR_DISINSTALLA='1'   toglie collegamenti e dati dello strumento (la cartella Nilufar Tools resta)
 #   $env:NILUFAR_NUOVA_CHIAVE='1'  chiede di nuovo la chiave
@@ -15,7 +15,7 @@ $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $ProgressPreference = 'SilentlyContinue'
 
-$Owner = if ($env:NILUFAR_OWNER) { $env:NILUFAR_OWNER } else { 'fntanyl' }
+$Owner = if ($env:NILUFAR_OWNER) { $env:NILUFAR_OWNER } else { 'DigitalWebNIL' }
 $Repo = if ($env:NILUFAR_REPO) { $env:NILUFAR_REPO } else { 'NilufarTools' }
 $InstallerBase = "https://raw.githubusercontent.com/$Owner/tool-installer/main"
 $Api = 'https://api.github.com'

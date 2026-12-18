@@ -1,7 +1,7 @@
 #!/bin/bash
 # Nilufar Tools - installazione su Mac (nessuna password di amministratore, nessun avviso di sicurezza).
 #
-#   curl -fsSL https://raw.githubusercontent.com/fntanyl/tool-installer/main/installa-mac.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/DigitalWebNIL/tool-installer/main/installa-mac.sh | bash
 #
 # Rilanciarlo = riparare (idempotente). Opzioni (dopo "bash -s --"):
 #   --disinstalla     toglie app e dati dello strumento (la cartella ~/Nilufar Tools resta)
@@ -14,7 +14,7 @@
 main() {
 set -euo pipefail
 
-OWNER="${NILUFAR_OWNER:-fntanyl}"
+OWNER="${NILUFAR_OWNER:-DigitalWebNIL}"
 REPO="${NILUFAR_REPO:-NilufarTools}"
 INSTALLER_BASE="https://raw.githubusercontent.com/$OWNER/tool-installer/main"
 API="https://api.github.com"
